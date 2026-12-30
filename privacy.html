@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>개인정보처리방침 (Privacy Policy) - MFAB NotebookLM Sync</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 48px auto; padding: 0 20px; line-height: 1.7; color: #1f2937; }
+    h1 { font-size: 1.7rem; border-bottom: 1px solid #e5e7eb; padding-bottom: 10px; }
+    h2 { font-size: 1.15rem; margin-top: 26px; }
+    code { background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.92em; }
+    .meta { color: #6b7280; font-size: 0.92rem; }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #e5e7eb; font-size: 0.9rem; color: #6b7280; }
+  </style>
+</head>
+<body>
+  <h1>개인정보처리방침 (Privacy Policy)</h1>
+  <p class="meta">적용 대상: MFAB NotebookLM Sync · 최종 수정일: 2026-12-31</p>
+
+  <h2>1. 앱의 성격 (About This Application)</h2>
+  <p>
+    MFAB NotebookLM Sync는 개인 사용자의 로컬 PC에서만 실행되는 데스크톱 동기화 도구입니다. 별도의 외부 백엔드 서버나 클라우드 중계 서버를 운영하지 않으며, 사용자의 로컬 PC에서 공식 Google OAuth 2.0 및 Google Drive API v3 엔드포인트로 직접 통신합니다.
+  </p>
+
+  <h2>2. 접근하는 Google 사용자 데이터 (Google User Data Accessed)</h2>
+  <p>
+    본 앱은 최소 권한 원칙에 따라 아래의 단일 비민감(non-sensitive) OAuth 권한만 요청합니다.
+  </p>
+  <ul>
+    <li><code>https://www.googleapis.com/auth/drive.file</code></li>
+  </ul>
+  <p>
+    이 권한은 <strong>본 앱이 직접 생성한 Google Drive 폴더 및 Google Docs 문서에 대한 생성·조회·수정·내보내기</strong>로만 엄격히 제한됩니다. 사용자의 기존 Google Drive 파일, 다른 폴더, 이메일, 연락처 등 그 밖의 어떠한 Google 계정 데이터에도 접근하지 않습니다.
+  </p>
+
+  <h2>3. 데이터 이용 목적 (How We Use Google User Data)</h2>
+  <ul>
+    <li>사용자가 지정한 로컬 문서 내용을 본인의 Google Drive 내 앱 생성 전용 Google Docs 문서로 생성하거나 기존 문서 ID를 유지한 채 갱신합니다.</li>
+    <li>갱신 직후 해당 Google Docs 문서를 일반 텍스트(<code>text/plain</code>)로 내보내기(<code>files.export</code>)하여 로컬 원본과의 내용 일치 여부를 검증합니다.</li>
+    <li>위 동기화 및 무결성 검증 목적 외에 데이터를 분석, 프로파일링, 광고, AI 모델 학습 등에 사용하지 않습니다.</li>
+  </ul>
+
+  <h2>4. 데이터 저장 및 보안 (Data Storage &amp; Security)</h2>
+  <ul>
+    <li>OAuth 클라이언트 설정, 액세스/리프레시 토큰, 앱이 생성한 문서 ID 및 동기화 해시 목록은 <strong>사용자의 로컬 PC 내 사용자 전용 로컬 디렉터리에만 저장</strong>됩니다.</li>
+    <li>인증 토큰 및 비밀 정보는 버전 관리(Git), 외부 저장소, 실행 로그에 기록하거나 전송하지 않습니다.</li>
+    <li>모든 API 통신은 HTTPS(TLS)를 통해 공식 Google API 엔드포인트와 직접 이루어집니다.</li>
+  </ul>
+
+  <h2>5. 제3자 제공 및 공유 (Data Sharing)</h2>
+  <p>
+    본 앱은 Google 사용자 데이터를 제3자에게 판매, 대여, 공유 또는 이전하지 않습니다. 데이터 전송은 동기화 대상 문서의 저장·검증을 위해 공식 Google API로 전송되는 경우로 한정됩니다.
+  </p>
+
+  <h2>6. 데이터 보관 기간 및 권한 철회 (Retention &amp; Revocation)</h2>
+  <ul>
+    <li>사용자는 언제든지 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google 계정 보안 설정(타사 앱 액세스 권한)</a>에서 본 앱의 접근 권한을 즉시 철회할 수 있습니다.</li>
+    <li>사용자는 로컬 PC에 저장된 토큰 및 레지스트리 파일을 직접 삭제하고, Google Drive 내 앱 생성 폴더 및 문서를 삭제하여 모든 데이터를 완전히 제거할 수 있습니다.</li>
+  </ul>
+
+  <h2>7. Google API 서비스 사용자 데이터 정책 준수 (Limited Use Disclosure)</h2>
+  <p>
+    MFAB NotebookLM Sync's use and transfer to any other app of information received from Google APIs will adhere to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+    including the Limited Use requirements.
+  </p>
+
+  <h2>8. 문의처 (Contact)</h2>
+  <p>
+    본 개인정보처리방침에 관한 문의는 아래 지원 이메일로 연락해 주시기 바랍니다.<br>
+    이메일: <a href="mailto:choijh20061106@gmail.com">choijh20061106@gmail.com</a>
+  </p>
+
+  <footer>
+    <a href="./index.html">← MFAB NotebookLM Sync 홈으로 돌아가기</a>
+  </footer>
+</body>
+</html>
